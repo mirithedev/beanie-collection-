@@ -18,13 +18,16 @@ h1{
 }
 .container{
     display: grid;
-    grid-template-columns: reapeat(auto-fit, minmax(220px, 1fr));
+    grid-template-columns: reapeat(2, 1fr);
+    gap: 40px;
+    padding: 20px;
 }
 .product {
   background: white;
-  padding: 15px;
+  padding: 20px;
   border-radius: 10px;
   transition: all 0.3s ease;
+  text-align: center;
 }
 .product:hover {
   box-shadow: 0 4px 15px rgba(0,0,0,0.1);
@@ -56,7 +59,7 @@ button {
   color: white;
   border: none;
   padding: 10px;
-  width: 100%;
+  width: 40%;
   border-radius: 5px;
   cursor: pointer;
   font-size: 14px;
